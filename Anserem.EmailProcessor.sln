@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anserem.EmailProcessor.Api", "Anserem.EmailProcessor.Api\Anserem.EmailProcessor.Api.csproj", "{5E3BC2FB-AAE9-4F05-95B5-827B3E4CD340}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anserem.EmailProcessor.Core", "Anserem.EmailProcessor.Core\Anserem.EmailProcessor.Core.csproj", "{5603446B-2892-4907-86F2-D3779BA829AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anserem.EmailProcessor.Core.Tests", "Anserem.EmailProcessor.Core.Tests\Anserem.EmailProcessor.Core.Tests.csproj", "{927B879F-27B5-4BD1-A3C3-12859D1D3919}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Anserem.EmailProcessor.Api.Tests", "Anserem.EmailProcessor.Api.Tests\Anserem.EmailProcessor.Api.Tests.csproj", "{073B449B-07D3-4544-8C61-39E6055FC2B4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5E3BC2FB-AAE9-4F05-95B5-827B3E4CD340}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E3BC2FB-AAE9-4F05-95B5-827B3E4CD340}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E3BC2FB-AAE9-4F05-95B5-827B3E4CD340}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E3BC2FB-AAE9-4F05-95B5-827B3E4CD340}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5603446B-2892-4907-86F2-D3779BA829AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5603446B-2892-4907-86F2-D3779BA829AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5603446B-2892-4907-86F2-D3779BA829AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5603446B-2892-4907-86F2-D3779BA829AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{927B879F-27B5-4BD1-A3C3-12859D1D3919}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{927B879F-27B5-4BD1-A3C3-12859D1D3919}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{927B879F-27B5-4BD1-A3C3-12859D1D3919}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{927B879F-27B5-4BD1-A3C3-12859D1D3919}.Release|Any CPU.Build.0 = Release|Any CPU
+		{073B449B-07D3-4544-8C61-39E6055FC2B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{073B449B-07D3-4544-8C61-39E6055FC2B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{073B449B-07D3-4544-8C61-39E6055FC2B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{073B449B-07D3-4544-8C61-39E6055FC2B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C92B4122-3A83-4541-846B-64AA38D21A95}
+	EndGlobalSection
+EndGlobal
