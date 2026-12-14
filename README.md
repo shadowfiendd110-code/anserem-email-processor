@@ -16,7 +16,7 @@
 - xUnit + Microsoft.AspNetCore.Mvc.Testing
 
 ## Структура решения
-
+```text
 Anserem.EmailProcessor/
 ├── Anserem.EmailProcessor.Core/         # бизнес-логика, без зависимостей от ASP.NET
 │   ├── Models/                          # EmailAddress, DomainRule
@@ -31,3 +31,4 @@ Anserem.EmailProcessor/
 ├── Anserem.EmailProcessor.Core.Tests/   # unit-тесты бизнес-логики
 ├── Anserem.EmailProcessor.Api.Tests/    # интеграционные тесты HTTP
 └── Anserem.EmailProcessor.sln
+```
